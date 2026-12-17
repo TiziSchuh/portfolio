@@ -4,4 +4,4 @@ title: "Tizian Maria Benedikt Schuhbeck"
 
 Hello :) 
 I'm research associate and PhD candidated at Goethe-Uiversity Frankfurt. 
-I'm also a member of the Measurement & Machine Learning Lab (MML Lab) [here](https://dgoretzko.github.io/Measurement-ML/).
+I'm also a member of the [Measurement & Machine Learning Lab (MML Lab)](https://dgoretzko.github.io/Measurement-ML/).
