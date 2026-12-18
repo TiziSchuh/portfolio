@@ -1,10 +1,10 @@
 [
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "Contact",
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "CV",
     "section": "",
-    "text": "schuhbeck@psych.uni-frankfurt.de / Goethe Uni webpage"
+    "text": "Since ?/2026\nPhD Candidate in Psychological Methods at Goethe University Frankfurt\n\n\nSince 11/2025\nResearch Associate in Psychological Methods at Goethe University Frankfurt\n\n\n2025\nMSc Mathematics at LMU Munich\n\n\n2022\nBSc Mathematics at LMU Munich"
   },
   {
     "objectID": "index.html",
@@ -14,17 +14,10 @@
     "text": "My name is Tizian — I’m a research associate and PhD candidate in psychological methods at Goethe-Uiversity Frankfurt. I’m also a member of the MML Lab led by David Goretzko.\n\nI developed the R-package MNIeffect"
   },
   {
-    "objectID": "index.html#halo",
-    "href": "index.html#halo",
-    "title": "Servus und Griaß di!",
-    "section": "Halo",
-    "text": "Halo\nI developed the R-package MNIeffect:"
-  },
-  {
-    "objectID": "cv.html",
-    "href": "cv.html",
-    "title": "CV",
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "Contact",
     "section": "",
-    "text": "Since ?/2026\nPhD Candidate in Psychological Methods at Goethe University Frankfurt\n\n\nSince 11/2025\nResearch Associate in Psychological Methods at Goethe University Frankfurt\n\n\n2025\nMSc Mathematics at LMU Munich\n\n\n2022\nBSc Mathematics at LMU Munich"
+    "text": "schuhbeck@psych.uni-frankfurt.de / Goethe Uni webpage"
   }
 ]
