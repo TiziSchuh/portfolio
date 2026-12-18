@@ -1,16 +1,23 @@
 [
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "CV",
     "section": "",
-    "text": "About this site"
+    "text": "Since ?/2026\nPhD Candidate in Psychological Methods at Goethe University Frankfurt\n\n\nSince 11/2025\nResearch Associate in Psychological Methods at Goethe University Frankfurt\n\n\n2025\nMSc Mathematics at LMU Munich\n\n\n2022\nBSc Mathematics at LMU Munich"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Tizian Maria Benedikt Schuhbeck",
+    "title": "Griaß di, habedere :)",
     "section": "",
-    "text": "Hello :) I’m research associate and PhD candidated at Goethe-Uiversity Frankfurt. I’m also a member of the Measurement & Machine Learning Lab (MML Lab)."
+    "text": "My name is Tizian — I’m a research associate and PhD candidate in psychological methods at Goethe-Uiversity Frankfurt. I’m also a member of the MML Lab led by David Goretzko.\n\nI developed the R-package MNIeffect"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "Contact",
+    "section": "",
+    "text": "schuhbeck@psych.uni-frankfurt.de / Goethe Uni webpage"
   }
 ]
