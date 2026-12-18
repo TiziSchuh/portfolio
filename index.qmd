@@ -1,7 +1,13 @@
 ---
-title: "Tizian Maria Benedikt Schuhbeck"
+title: "Griaß di, habedere :)"
 ---
 
-Hello :) 
-I'm research associate and PhD candidated at Goethe-Uiversity Frankfurt. 
-I'm also a member of the [Measurement & Machine Learning Lab (MML Lab)](https://dgoretzko.github.io/Measurement-ML/).
+My name is Tizian --- I'm a research associate and PhD candidate in psychological methods at Goethe-Uiversity Frankfurt. 
+I'm also a member of the **MML Lab** led by David Goretzko.
+
+[![](assets/Measurement & Machine Learning Lab.svg){width=150}](https://dgoretzko.github.io/Measurement-ML/)
+
+
+I developed the R-package `MNIeffect` 
+
+[![](assets/MNIeffect.svg){width=55}](https://github.com/TiziSchuh/MNIeffect)
